@@ -22,7 +22,7 @@ This project is being developed in phases. The frontend implementation has been 
 * Modern UI Design
 * Structured Website Layout
 
-## Demo Video
+## Demo Video(in below link)
 
 **(The video below demonstrates the current frontend implementation of the website.)**
 
@@ -30,7 +30,7 @@ This project is being developed in phases. The frontend implementation has been 
 
 The complete full-stack implementation, including backend functionality and proper asset integration, will be added in future updates.
 
-[Add your demo video here]
+https://youtube.com/shorts/XvolOmBTIoE?si=JQBnJSCMRLLfmu77
 
 ## Future Enhancements
 
