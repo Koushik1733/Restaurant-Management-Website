@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Online Order</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="order-body">
+
+<header>
+
+    <div class="navbar">
+
+        <div class="nav-links">
+
+            <a href="home.html">
+                <button class="nav-btn">Home</button>
+            </a>
+
+            <a href="menu.html">
+                <button class="nav-btn">Menu</button>
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+<div class="form-container">
+
+    <h2>Online Delivery</h2>
+
+    <form onsubmit="return validateOrder(event)">
+
+        <div class="form-group">
+
+            <label>Name</label>
+
+            <input
+            type="text"
+            minlength="3"
+            required>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Address</label>
+
+            <textarea required></textarea>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Phone Number</label>
+
+            <input
+            type="tel"
+            pattern="[0-9]{10}"
+            maxlength="10"
+            required>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Payment Method</label>
+
+            <select required>
+
+                <option value="">
+                    Select Payment Method
+                </option>
+
+                <option>
+                    Cash On Delivery
+                </option>
+
+                <option>
+                    UPI
+                </option>
+
+                <option>
+                    Card
+                </option>
+
+            </select>
+
+        </div>
+
+        <button
+        type="submit"
+        class="submit-btn"
+        >
+            Place Order
+        </button>
+
+    </form>
+
+    <div class="order-cart-box">
+
+        <h2>Review Cart</h2>
+
+        <div id="review-cart-items"></div>
+
+        <button
+        class="add-more-btn"
+        onclick="window.location.href='menu.html'"
+        >
+            Add More Items
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

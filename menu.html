@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Menu</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="menu-body">
+
+<header>
+
+    <div class="navbar">
+
+        <div class="nav-links">
+
+            <a href="home.html">
+                <button class="nav-btn">Home</button>
+            </a>
+
+            <a href="online.html">
+                <button class="nav-btn">Online Order</button>
+            </a>
+
+            <a href="order.html">
+                <button class="nav-btn">Restaurant Order</button>
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+<h1 class="section-title">
+    Our Menu
+</h1>
+
+<section class="floating-menu-layout">
+
+    <div
+    class="floating-category left-top"
+    onclick="openMenuDialog('burger-dialog',this)"
+    >
+
+        <div class="category-circle">
+
+            <img
+            src="Screenshot 2025-06-25 212318.png"
+            >
+
+        </div>
+
+        <div class="category-line">
+
+            <span>Burgers</span>
+
+        </div>
+
+    </div>
+
+    <div
+    class="floating-category right-top"
+    onclick="openMenuDialog('pizza-dialog',this)"
+    >
+
+        <div class="category-circle">
+
+            <img
+            src="Screenshot 2025-06-25 215637.png"
+            >
+
+        </div>
+
+        <div class="category-line">
+
+            <span>Pizza</span>
+
+        </div>
+
+    </div>
+
+    <div
+    class="floating-category left-middle"
+    onclick="openMenuDialog('pasta-dialog',this)"
+    >
+
+        <div class="category-circle">
+
+            <img
+            src="Screenshot 2025-06-25 220847.png"
+            >
+
+        </div>
+
+        <div class="category-line">
+
+            <span>Pasta</span>
+
+        </div>
+
+    </div>
+
+    <div
+    class="floating-category right-middle"
+    onclick="openMenuDialog('drinks-dialog',this)"
+    >
+
+        <div class="category-circle">
+
+            <img
+            src="Screenshot 2025-06-25 224450.png"
+            >
+
+        </div>
+
+        <div class="category-line">
+
+            <span>Drinks</span>
+
+        </div>
+
+    </div>
+
+    <div
+    class="floating-category left-bottom"
+    onclick="openMenuDialog('dessert-dialog',this)"
+    >
+
+        <div class="category-circle">
+
+            <img
+            src="Screenshot 2025-06-25 230133.png"
+            >
+
+        </div>
+
+        <div class="category-line">
+
+            <span>Desserts</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<div
+class="dialog-overlay"
+id="dialog-overlay"
+>
+
+    <!-- BURGERS -->
+
+    <div
+    class="menu-dialog"
+    id="burger-dialog"
+    >
+
+        <button
+        class="close-btn"
+        onclick="closeDialog()"
+        >
+            ✕
+        </button>
+
+        <h2>Burgers</h2>
+
+        <div class="dialog-items">
+
+            <div class="dialog-item">
+
+                <span>Veg Burger</span>
+
+                <div>
+
+                    <span>$5.99</span>
+
+                    <button
+                    onclick="addToCart('Veg Burger',5.99)"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="dialog-item">
+
+                <span>Cheese Burger</span>
+
+                <div>
+
+                    <span>$8.99</span>
+
+                    <button
+                    onclick="addToCart('Cheese Burger',8.99)"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="dialog-item">
+
+                <span>Schezewaan Burger</span>
+
+                <div>
+
+                    <span>$11.99</span>
+
+                    <button
+                    onclick="addToCart('Schezewaan Burger',11.99)"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PIZZA -->
+
+    <div
+    class="menu-dialog"
+    id="pizza-dialog"
+    >
+
+        <button
+        class="close-btn"
+        onclick="closeDialog()"
+        >
+            ✕
+        </button>
+
+        <h2>Pizza</h2>
+
+        <div class="dialog-items">
+
+            <div class="dialog-item">
+
+                <span>Panner Pizza</span>
+
+                <div>
+
+                    <span>$12.99</span>
+
+                    <button
+                    onclick="addToCart('Panner Pizza',12.99)"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="dialog-item">
+
+                <span>Cheese Pizza</span>
+
+                <div>
+
+                    <span>$10.99</span>
+
+                    <button
+                    onclick="addToCart('Cheese Pizza',10.99)"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="dialog-item">
+
+                <span>Pineapple Pizza</span>
+
+                <div>
+
+                    <span>$16.99</span>
+
+                    <button
+                    onclick="addToCart('Pineapple Pizza',16.99)"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PASTA -->
+
+    <div
+    class="menu-dialog"
+    id="pasta-dialog"
+    >
+
+        <button
+        class="close-btn"
+        onclick="closeDialog()"
+        >
+            ✕
+        </button>
+
+        <h2>Pasta</h2>
+
+        <div class="dialog-items">
+
+            <div class="dialog-item">
+
+                <span>Spaghetti</span>
+
+                <div>
+
+                    <span>$8.99</span>
+
+                    <button
+                    onclick="addToCart('Spaghetti',8.99)"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="dialog-item">
+
+                <span>Linguine</span>
+
+                <div>
+
+                    <span>$11.99</span>
+
+                    <button
+                    onclick="addToCart('Linguine',11.99)"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="dialog-item">
+
+                <span>Fettuccine</span>
+
+                <div>
+
+                    <span>$23.99</span>
+
+                    <button
+                    onclick="addToCart('Fettuccine',23.99)"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- DRINKS -->
+
+    <div
+    class="menu-dialog"
+    id="drinks-dialog"
+    >
+
+        <button
+        class="close-btn"
+        onclick="closeDialog()"
+        >
+            ✕
+        </button>
+
+        <h2>Drinks</h2>
+
+        <div class="dialog-items">
+
+            <div class="dialog-item">
+
+                <span>Coco Cola</span>
+
+                <div>
+
+                    <span>$4.99</span>
+
+                    <button
+                    onclick="addToCart('Coco Cola',4.99)"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="dialog-item">
+
+                <span>Pepsi</span>
+
+                <div>
+
+                    <span>$1.99</span>
+
+                    <button
+                    onclick="addToCart('Pepsi',1.99)"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="dialog-item">
+
+                <span>Lime Juice</span>
+
+                <div>
+
+                    <span>$3.99</span>
+
+                    <button
+                    onclick="addToCart('Lime Juice',3.99)"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- DESSERTS -->
+
+    <div
+    class="menu-dialog"
+    id="dessert-dialog"
+    >
+
+        <button
+        class="close-btn"
+        onclick="closeDialog()"
+        >
+            ✕
+        </button>
+
+        <h2>Desserts</h2>
+
+        <div class="dialog-items">
+
+            <div class="dialog-item">
+
+                <span>Ice Cream</span>
+
+                <div>
+
+                    <span>$4.99</span>
+
+                    <button
+                    onclick="addToCart('Ice Cream',4.99)"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="dialog-item">
+
+                <span>Milk Shake</span>
+
+                <div>
+
+                    <span>$1.99</span>
+
+                    <button
+                    onclick="addToCart('Milk Shake',1.99)"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="dialog-item">
+
+                <span>Pastry</span>
+
+                <div>
+
+                    <span>$3.99</span>
+
+                    <button
+                    onclick="addToCart('Pastry',3.99)"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<section class="cart-section">
+
+    <h2>Your Cart</h2>
+
+    <div id="cart-items"></div>
+
+    <div class="total-box">
+
+        Total : $<span id="total">0</span>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
